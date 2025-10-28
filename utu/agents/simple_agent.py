@@ -136,7 +136,11 @@ class SimpleAgent:
             return self.tools
 
         tools_list: list[Tool] = []
-        tools_list += await self.env.get_tools()  # add env tools
+        try:
+            tools_list += await self.env.get_tools()  # add env tools
+        except Exception as e:
+            logger.error(f"Error getting tools from env: {e}")
+            pass
         # TODO: handle duplicate tool names
         for _, toolkit_config in self.config.toolkits.items():
             toolkit = await self._load_toolkit(toolkit_config)

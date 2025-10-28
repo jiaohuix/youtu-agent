@@ -18,6 +18,10 @@ from .utils import get_tools_map as get_tools_map, get_tools_schema as get_tools
 from .video_toolkit import VideoToolkit
 from .wikipedia_toolkit import WikipediaSearchTool
 
+## 自定义内置工具
+from .my_toolkit import MyToolkit
+from .skills_toolkit import SkillsManagerToolkit
+
 TOOLKIT_MAP: dict[str, type[AsyncBaseToolkit]] = {
     "search": SearchToolkit,
     "document": DocumentToolkit,
@@ -35,6 +39,9 @@ TOOLKIT_MAP: dict[str, type[AsyncBaseToolkit]] = {
     "tabular": TabularDataToolkit,
     "memory_simple": SimpleMemoryToolkit,
     "user_interaction": UserInteractionToolkit,
+    "my_toolkit": MyToolkit,
+    "skills_manager": SkillsManagerToolkit,
+
 }
 
 
