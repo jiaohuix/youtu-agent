@@ -1,0 +1,7 @@
+name: my_toolkit
+mode: builtin
+# activated_tools: null  # null 表示激活所有工具
+# activated_tools: ["get_current_time", "get_weather", "calculation"]  # null 表示激活所有工具
+activated_tools: ["get_current_time", "get_weather"]  # null 表示激活所有工具
+# config:
+#   自定义配置项

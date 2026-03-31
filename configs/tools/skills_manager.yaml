@@ -1,0 +1,5 @@
+name: skills_manager
+mode: builtin
+activated_tools: null  # null 表示激活所有工具
+config:
+  skills_dir: "configs/skills/medical_skills/"  # 技能目录路径
